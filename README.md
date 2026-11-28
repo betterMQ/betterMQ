@@ -120,7 +120,7 @@ Reference docs will live on the site. Until then, run the broker and use **`/doc
 
 ## Contributions
 
-Pull requests are disabled.
+Pull requests are by invitation. If you want to contribute something, open an issue describing it first and we will take it from there. PRs from other accounts are closed automatically.
 
 ## License
 
